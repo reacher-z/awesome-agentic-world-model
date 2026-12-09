@@ -47,6 +47,7 @@ Foundations: state-transition world models and model-based RL that predict the n
 | Model | Paper | Venue |
 |:-:|:-|:-:|
 ||
+| `WebWorld` | [arXiv:2608.30530](https://arxiv.org/abs/2608.30530)<br>WebWorld: The Browser as a World Model for Self-Improving Web Code | EMNLP 2026 |
 | `-` | Dyna, an integrated architecture for learning, planning, and reacting | SIGART 1991 |
 | `-` | [![arXiv](https://img.shields.io/badge/arXiv-1803.10122-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/1803.10122)<br>Recurrent World Models Facilitate Policy Evolution | NeurIPS 2018 |
 | `-` | [![arXiv](https://img.shields.io/badge/arXiv-1906.08253-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/1906.08253)<br>When to Trust Your Model: Model-Based Policy Optimization | NeurIPS 2019 |
